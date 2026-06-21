@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "name": "ExampleAddon",
+  "version": "1.0.0",
+  "syntaxes": [
+    {
+      "kind": "effect",
+      "pattern": "draw particle",
+      "insertText": "draw particle ${1:flame} at ${2:player}",
+      "contexts": [
+        "body"
+      ],
+      "description": "Dessine une particule à une position."
+    },
+    {
+      "kind": "expression",
+      "pattern": "custom value",
+      "insertText": "custom value of ${1:player}",
+      "contexts": [
+        "expression"
+      ],
+      "description": "Retourne une valeur personnalisée.",
+      "returnType": "text"
+    }
+  ]
+}
